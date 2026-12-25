@@ -1,0 +1,392 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.homePage {
+  min-height: 100vh;
+  padding: 110px 20px 40px;
+  font-family: Arial, sans-serif;
+  color: white;
+
+  background:
+    radial-gradient(
+      circle at 80% 25%,
+      #49200e 0%,
+      transparent 35%
+    ),
+    #101010;
+}
+
+/* ASOSIY QISM */
+
+.hero {
+  position: relative;
+  max-width: 1200px;
+  min-height: 400px;
+  margin: auto;
+  padding: 35px 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  background: linear-gradient(
+    135deg,
+    #222222,
+    #171717 55%,
+    #32190e
+  );
+
+  border: 1px solid #ff450044;
+  border-radius: 30px;
+  overflow: hidden;
+
+  box-shadow: 0 15px 45px #0008;
+
+  animation: fadeUp 0.8s ease;
+}
+
+/* CHAP TOMON */
+
+.heroText {
+  position: relative;
+  z-index: 2;
+  width: 55%;
+}
+
+.smallText {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 8px 15px;
+  margin-bottom: 18px;
+
+  background: #ff450019;
+  border: 1px solid #ff450066;
+  border-radius: 30px;
+
+  color: #ff7135;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.statusDot {
+  width: 9px;
+  height: 9px;
+  background: #ff4500;
+  border-radius: 50%;
+  animation: pulse 1.5s infinite;
+}
+
+.heroText h1 {
+  font-size: clamp(38px, 5vw, 70px);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 15px;
+  letter-spacing: -2px;
+}
+
+.heroText h1 span {
+  color: #ff4500;
+  text-shadow: 0 0 25px #ff450055;
+}
+
+.heroText h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.heroText p {
+  max-width: 460px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #cccccc;
+  margin-bottom: 24px;
+}
+
+/* TUGMA */
+
+.heroBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+
+  padding: 15px 25px;
+  border-radius: 14px;
+
+  background: linear-gradient(
+    135deg,
+    #ff3b00,
+    #ff8a00
+  );
+
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+
+  box-shadow: 0 8px 25px #ff450055;
+  transition: 0.3s;
+}
+
+.heroBtn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px #ff450088;
+}
+
+.heroBtn span {
+  font-size: 23px;
+  transition: transform 0.3s;
+}
+
+.heroBtn:hover span {
+  transform: translateX(5px);
+}
+
+/* BURGER RASMI */
+
+.heroImage {
+  position: relative;
+  width: 45%;
+  min-height: 300px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.burgerCircle {
+  position: absolute;
+  width: 270px;
+  height: 270px;
+  border-radius: 50%;
+
+  background: radial-gradient(
+    circle,
+    #ff6500aa,
+    #ff450033 55%,
+    transparent 75%
+  );
+
+  filter: blur(15px);
+  animation: glow 3s ease-in-out infinite;
+}
+
+.heroImage img {
+  position: relative;
+  z-index: 1;
+
+  width: 320px;
+  max-width: 100%;
+  height: 280px;
+
+  object-fit: contain;
+
+  filter: drop-shadow(
+    0 20px 15px rgba(0, 0, 0, 0.65)
+  );
+
+  animation: burgerFloat 4s ease-in-out infinite;
+}
+
+/* KARTOCHKALAR */
+
+.homeCards {
+  max-width: 1200px;
+  margin: 25px auto 0;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.homeCard {
+  position: relative;
+  padding: 25px 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  background: linear-gradient(
+    145deg,
+    #242424,
+    #181818
+  );
+
+  border: 1px solid #ffffff15;
+  border-radius: 22px;
+
+  box-shadow: 0 10px 25px #0005;
+
+  transition: transform 0.3s,
+              border-color 0.3s,
+              box-shadow 0.3s;
+
+  animation: fadeUp 1s ease;
+}
+
+.homeCard:hover {
+  transform: translateY(-8px);
+  border-color: #ff4500;
+  box-shadow: 0 12px 30px #ff450025;
+}
+
+.cardIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 60px;
+  height: 60px;
+  margin-bottom: 15px;
+
+  border-radius: 18px;
+  background: #ff450020;
+
+  font-size: 30px;
+}
+
+.homeCard h3 {
+  color: #ff652b;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.homeCard p {
+  color: #cccccc;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* ANIMATSIYALAR */
+
+@keyframes burgerFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 #ff450077;
+  }
+
+  50% {
+    box-shadow: 0 0 0 6px #ff450000;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .hero {
+    padding: 25px;
+  }
+
+  .heroImage img {
+    width: 260px;
+    height: 240px;
+  }
+
+  .heroText h2 {
+    font-size: 20px;
+  }
+}
+
+/* TELEFON */
+
+@media (max-width: 700px) {
+  .homePage {
+    padding: 100px 12px 25px;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 25px 15px;
+    gap: 10px;
+    min-height: auto;
+    border-radius: 22px;
+  }
+
+  .heroText {
+    width: 100%;
+    text-align: center;
+  }
+
+  .heroText h1 {
+    font-size: 38px;
+  }
+
+  .heroText h2 {
+    font-size: 19px;
+  }
+
+  .heroText p {
+    font-size: 14px;
+    margin: 0 auto 18px;
+  }
+
+  .heroImage {
+    width: 100%;
+    min-height: 200px;
+  }
+
+  .heroImage img {
+    width: 230px;
+    height: 200px;
+  }
+
+  .burgerCircle {
+    width: 180px;
+    height: 180px;
+  }
+
+  .homeCards {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .homePage *,
+  .homePage *::before {
+    animation: none !important;
+    transition: none !important;
+  }
+}
